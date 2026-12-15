@@ -1,0 +1,9 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "ICM-42688-P")(type "KiCad")(uri "${KIPRJMOD}/Resources/ICM-42688-P")(options "")(descr ""))
+  (lib (name "STM32F401CCU6")(type "KiCad")(uri "${KIPRJMOD}/Resources/STM32F401CCU6")(options "")(descr ""))
+  (lib (name "ECS-.327-6-12RR-TR")(type "KiCad")(uri "${KIPRJMOD}/Resources/ECS-.327-6-12RR-TR")(options "")(descr ""))
+  (lib (name "TLV75533PDRVR")(type "KiCad")(uri "${KIPRJMOD}/Resources/TLV75533PDRVR")(options "")(descr ""))
+  (lib (name "SG-210STF 25.0000ML3")(type "KiCad")(uri "${KIPRJMOD}/Resources/SG-210STF 25.0000ML3")(options "")(descr ""))
+  (lib (name "M2_2.2mm")(type "KiCad")(uri "${KIPRJMOD}/Resources/M2_2.2mm")(options "")(descr ""))
+)
