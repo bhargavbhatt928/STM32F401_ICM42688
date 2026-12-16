@@ -1,0 +1,10 @@
+../Core/Src/icm42688.c:27:20:cs_select	16	static
+../Core/Src/icm42688.c:31:20:cs_deselect	16	static
+../Core/Src/icm42688.c:35:13:write_reg	24	static
+../Core/Src/icm42688.c:44:13:read_regs	32	static
+../Core/Src/icm42688.c:58:14:accel_sensitivity_lsb_per_g	16	static
+../Core/Src/icm42688.c:68:14:gyro_sensitivity_lsb_per_dps	16	static
+../Core/Src/icm42688.c:79:6:icm42688_who_am_i	16	static
+../Core/Src/icm42688.c:83:6:icm42688_reset	16	static
+../Core/Src/icm42688.c:91:6:icm42688_init	24	static
+../Core/Src/icm42688.c:133:6:icm42688_read	48	static
